@@ -19,7 +19,7 @@ export const ScrollSequence = ({ progress }: ScrollSequenceProps) => {
 
         for (let i = 0; i < totalFrames; i++) {
             const img = new Image();
-            img.src = `/sequence/frame-${(i + 1).toString().padStart(3, "0")}.jpg`;
+            img.src = `/animated-web/sequence/frame-${(i + 1).toString().padStart(3, "0")}.jpg`;
             img.onload = () => {
                 count++;
                 setLoadedCount(prev => prev + 1);
